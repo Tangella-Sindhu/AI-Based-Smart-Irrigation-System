@@ -1,0 +1,75 @@
+MODEL COMPARISON REPORT
+=======================
+
+Project: AI-Based Irrigation Management System
+
+Four machine learning models were trained and evaluated using the same
+5,000-row irrigation dataset and the same 80/20 train-test split.
+
+The models were compared on two tasks:
+
+1. Classification: Predict whether irrigation is needed (Yes/No)
+2. Regression: Predict the required amount of water in millimeters
+
+
+CLASSIFICATION COMPARISON
+=========================
+
+Model                         Accuracy
+
+Random Forest                 98.30%
+Gradient Boosting             99.80%
+Logistic Regression           85.30%
+XGBoost                       99.70%
+
+
+REGRESSION COMPARISON
+=====================
+
+Model                         MAE (mm)       R²
+
+Random Forest                 5.17           0.945
+Gradient Boosting             3.92           0.971
+Linear Regression             8.48           0.883
+XGBoost                       4.22           0.964
+
+
+MODEL-WISE SUMMARY
+==================
+
+1. Random Forest
+   Accuracy: 98.30%
+   MAE: 5.17 mm
+   R²: 0.945
+   Result: Good performance.
+
+2. Gradient Boosting
+   Accuracy: 99.80%
+   MAE: 3.92 mm
+   R²: 0.971
+   Result: Best overall performance.
+
+3. Logistic Regression + Linear Regression
+   Accuracy: 85.30%
+   MAE: 8.48 mm
+   R²: 0.883
+   Result: Lowest performance among the four models.
+
+4. XGBoost
+   Accuracy: 99.70%
+   MAE: 4.22 mm
+   R²: 0.964
+   Result: Very strong performance, slightly below Gradient Boosting.
+
+
+FINAL COMPARISON
+================
+
+Best Classifier: Gradient Boosting
+Best Regressor: Gradient Boosting
+
+Gradient Boosting achieved the highest classification accuracy,
+the lowest water prediction error, and the highest R² score.
+
+Therefore, Gradient Boosting is selected as the current final model
+for the irrigation prediction system.
