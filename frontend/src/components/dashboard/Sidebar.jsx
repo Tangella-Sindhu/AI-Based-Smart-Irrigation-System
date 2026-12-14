@@ -41,7 +41,7 @@ export default function Sidebar() {
     try {
       const token = typeof window !== "undefined" ? localStorage.getItem("token") : null;
       if (token) {
-        await fetch("http://127.0.0.1:8000/auth/logout", {
+        await fetch(`${process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000"}/auth/logout`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
